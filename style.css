@@ -1,0 +1,9 @@
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:24px;color:#1f2328;line-height:1.7}
+header{border-bottom:2px solid #e5e5e5;margin-bottom:24px}
+h1{font-size:1.8rem;margin:0 0 4px}
+.sub{color:#57606a;margin:0 0 16px}
+h2{font-size:1.15rem;margin-top:28px}
+.yt{background:#fff5f5;border-left:4px solid #ff0000;padding:4px 16px}
+code{background:#f3f3f3;padding:1px 4px;border-radius:3px}
+footer{border-top:1px solid #e5e5e5;margin-top:40px;padding-top:12px;color:#57606a;font-size:.9rem}
+a{color:#0969da}
