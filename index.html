@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short Post Scheduler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Short Post Scheduler</h1>
+  <p class="sub">自分のYouTubeチャンネル向け 予約投稿ツール / A private scheduling tool for my own YouTube channels</p>
+</header>
+<main>
+  <section>
+    <h2>概要 / About</h2>
+    <p>Short Post Scheduler は、渡邉涼太（個人）が運営する自分のYouTubeチャンネル（「モノの由来ラボ」「ミチクサ・ショート」など）に、自作のショート動画を予約投稿するための個人用ツールです。</p>
+    <p>Short Post Scheduler is a personal tool operated by Ryota Watanabe (individual) to upload and schedule his own short videos to the YouTube channels he owns and operates (e.g. "モノの由来ラボ" and "ミチクサ・ショート"). It is not offered to the public and is used only with channels owned by the operator.</p>
+  </section>
+  <section>
+    <h2>仕組み / How it works</h2>
+    <ol>
+      <li>The operator places a finished video file and a small JSON file (title, description, privacy status, scheduled publish time) in a Google Drive folder he owns.</li>
+      <li>A Google Apps Script, authorized by the channel owner through Google OAuth 2.0, reads the folder and calls the YouTube Data API (<code>videos.insert</code>, <code>thumbnails.set</code>) to upload the video to that owner's channel with the scheduled publish time.</li>
+      <li>The result (video ID and URL) is written back to the same Drive folder for the operator's records.</li>
+    </ol>
+  </section>
+  <section class="yt">
+    <h2>YouTube API Services</h2>
+    <p>This tool uses YouTube API Services. By using this tool, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+    <p>本ツールは YouTube API Services を利用しています。</p>
+  </section>
+  <section>
+    <h2>Links</h2>
+    <ul>
+      <li><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></li>
+      <li><a href="terms.html">利用規約 / Terms of Service</a></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>Operator: Ryota Watanabe (individual) — Contact: <a href="mailto:yurai.studio.jp@gmail.com">yurai.studio.jp@gmail.com</a></p>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></p>
+</footer>
+</body>
+</html>
