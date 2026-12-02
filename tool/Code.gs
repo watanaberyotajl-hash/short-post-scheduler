@@ -117,7 +117,7 @@ function upload_(job, videoFile, folder) {
   const at = job.publish_at ? new Date(job.publish_at) : null;
   const scheduled = at && at.getTime() > now.getTime() + 5 * 60 * 1000;
   const status = {
-    privacyStatus: scheduled ? 'private' : 'public',
+    privacyStatus: scheduled ? 'private' : (job.privacy || 'public'),
     selfDeclaredMadeForKids: !!job.made_for_kids,
     containsSyntheticMedia: job.contains_synthetic_media !== false
   };
