@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Short Post Scheduler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Privacy Policy / プライバシーポリシー</h1>
+  <p class="sub">Short Post Scheduler — Last updated: 2026-12-02</p>
+</header>
+<main>
+  <section>
+    <h2>1. Who we are</h2>
+    <p>Short Post Scheduler ("the Tool") is a personal tool operated by Ryota Watanabe, an individual in Tokyo, Japan ("the Operator"). The Tool is used only by the Operator with YouTube channels he owns and operates. Contact: <a href="mailto:yurai.studio.jp@gmail.com">yurai.studio.jp@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>2. Use of YouTube API Services</h2>
+    <p>The Tool uses YouTube API Services. By using the Tool, users agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. The <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> also applies to data handled through YouTube API Services.</p>
+  </section>
+  <section>
+    <h2>3. Information we access</h2>
+    <p>When a channel owner authorizes the Tool through Google OAuth 2.0, the Tool receives an access token with only these scopes: <code>https://www.googleapis.com/auth/youtube.upload</code> (upload videos and set their thumbnails) and <code>https://www.googleapis.com/auth/youtube.readonly</code> (read the authorized channel's ID and title). Using this authorization, the Tool only:</p>
+    <ul>
+      <li>uploads videos prepared by the Operator to the authorized channel (<code>videos.insert</code>);</li>
+      <li>sets the title, description, tags, privacy status, scheduled publish time, "made for kids" and altered/synthetic content settings of those videos;</li>
+      <li>sets custom thumbnails for those videos (<code>thumbnails.set</code>);</li>
+      <li>reads basic information of the authorized channel (channel ID and title) to confirm the upload destination.</li>
+    </ul>
+    <p>The Tool does not access viewers' personal data, comments, subscribers, analytics or any other user's data.</p>
+  </section>
+  <section>
+    <h2>4. How we use and store information</h2>
+    <ul>
+      <li>OAuth tokens are stored only in the Google Apps Script property store of the Operator's own Google account and are used only to perform the uploads described above.</li>
+      <li>Upload results (video ID, URL, upload time) are written to a Google Drive folder owned by the Operator, for the Operator's own records.</li>
+      <li>No API data is sold, shared with, or disclosed to any third party.</li>
+      <li>API data is not stored longer than necessary. Upload records are kept for the Operator's own management and deleted when no longer needed, and in any case within the periods required by the YouTube API Services Developer Policies.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>5. Cookies</h2>
+    <p>The Tool and this website do not place, access, or recognize cookies or similar technologies on users' devices or browsers.</p>
+  </section>
+  <section>
+    <h2>6. Revoking access</h2>
+    <p>A channel owner can revoke the Tool's access at any time from the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. After revocation, any stored tokens become invalid and are deleted from the Tool.</p>
+  </section>
+  <section>
+    <h2>7. Changes and contact</h2>
+    <p>This policy may be updated; the date above shows the latest version. Questions: <a href="mailto:yurai.studio.jp@gmail.com">yurai.studio.jp@gmail.com</a></p>
+  </section>
+  <section>
+    <h2>日本語 / Japanese</h2>
+    <p><a href="privacy-ja.html">プライバシーポリシー（日本語要約）</a></p>
+  </section>
+</main>
+<footer><p><a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></p></footer>
+</body>
+</html>
